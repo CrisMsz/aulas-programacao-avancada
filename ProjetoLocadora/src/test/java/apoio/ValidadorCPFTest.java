@@ -28,7 +28,7 @@ public class ValidadorCPFTest {
     @Test
     @DisplayName("Caminho feliz: deve aceitar CPF válido apenas com números")
     void deveAceitarCpfValidoSemPontuacao() {
-        assertFalse(ValidadorCPF.isValido("52998224725"));
+        assertTrue(ValidadorCPF.isValido("52998224725"));
     }
 
     @Test
